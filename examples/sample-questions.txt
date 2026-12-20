@@ -1,0 +1,24 @@
+1. A cloud service charges f(x) = 4x + 10 dollars for x gigabytes. What is f(5)?
+A) 20
+B) 30
+C) 40
+D) 50
+Answer: B
+Skill: Function evaluation
+Explanation: f(5) = 4(5) + 10 = 30.
+
+2. The table shows values of a function f. What is f(2)?
+| x    | 1 | 2 | 3  |
+| f(x) | 5 | 8 | 11 |
+A) 5
+B) 8
+C) 11
+D) 2
+Answer: B
+Skill: Reading tables
+Explanation: Find x = 2 in the table: f(2) = 8.
+
+3. A script handles 3 files every 4 seconds. How many files per second? (fraction or decimal)
+Answer: 3/4 | 0.75
+Skill: Fractions
+Explanation: 3 files / 4 seconds = 3/4 = 0.75.

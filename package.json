@@ -1,0 +1,31 @@
+{
+  "name": "question-bank-import",
+  "version": "0.1.0",
+  "description": "Turn a Word, PDF or plain-text question bank into structured multiple-choice and open questions, right in the browser.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "keywords": [
+    "quiz",
+    "import",
+    "docx",
+    "pdf",
+    "question-bank",
+    "education",
+    "sat"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marva3/question-bank-import.git"
+  },
+  "homepage": "https://github.com/marva3/question-bank-import#readme",
+  "bugs": {
+    "url": "https://github.com/marva3/question-bank-import/issues"
+  }
+}
